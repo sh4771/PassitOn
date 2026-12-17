@@ -65,7 +65,7 @@ export function GarmentPage({ garment: initialGarment }: GarmentPageProps) {
         </div>
       </div>
 
-      <div className="relative mt-8 px-8 h-[420px]" onClick={nextCard}>
+      <div className="relative mt-8 grid px-8 pb-12 pr-12" onClick={nextCard}>
         {garment.transfers.slice().reverse().map((transfer, index) => {
           const reverseIndex = totalCards - 1 - index;
           const offset = reverseIndex - currentCard;

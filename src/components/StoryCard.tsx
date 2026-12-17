@@ -124,7 +124,7 @@ export function StoryCard({
 
   return (
     <motion.div
-      className="absolute left-8 right-8 bg-white rounded-[28px] overflow-hidden cursor-pointer"
+      className="relative col-start-1 row-start-1 self-start bg-white rounded-[28px] overflow-hidden cursor-pointer"
       style={{
         border: `2px solid ${theme.borderColor}`,
         boxShadow: isActive ? "0 16px 40px rgba(0,0,0,0.08)" : "none",
